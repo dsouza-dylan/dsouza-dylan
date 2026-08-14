@@ -5,9 +5,11 @@ I'm an undergraduate **Data Science** student at the **University of California 
 ---
 
 ## Technical Skills
-- **Languages:** Python, SQL (PostgreSQL), R, Java, HTML, CSS, JavaScript
-- **Libraries/Frameworks:** pandas, NumPy, scikit-learn, PyTorch, TensorFlow, PySpark, Matplotlib, Plotly, NLTK, LangChain, AWS, Git
-- **Core Competencies:** Data Cleaning/Visualization, EDA, ETL Pipelines, A/B Testing, Financial Modeling, Time Series Analysis, NLP
+- **Languages:** SQL (PostgreSQL), Python, R, JavaScript, HTML, CSS, Java
+- **Libraries:** pandas, NumPy, statsmodels, SciPy, Matplotlib, Seaborn, scikit-learn, XGBoost, NLTK, HF Transformers, FAISS
+- **Frameworks:** dbt, Airflow, Spark, Streamlit, pytest, MLflow, PyTorch, LangChain, FastAPI
+- **Tools:** Git, GitHub Actions, AWS, BigQuery, Tableau, Power BI, Docker, Excel, Kafka, Iceberg, Neo4j, Bash, Claude Code
+- **Core Competencies:** EDA, Statistical Modeling, Hypothesis Testing, Data Visualization, Machine Learning, Feature Engineering, Time Series, NLP, Deep Learning, GenAI, RAG, Vector Databases, Prompt Engineering, CI/CD, Data Journalism
 
 ---
 
