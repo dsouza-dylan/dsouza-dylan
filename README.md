@@ -1,19 +1,22 @@
-# Hi, I'm **Dylan Dsouza**.
+<p align="center">
+  <img src="images/banner.webp" alt="Hi, I'm Dylan. Nature speaks in data. I'm here to translate." width="100%">
+</p>
 
-I'm an undergraduate **Data Science** student at the **University of California San Diego**, specializing in **Machine Learning** and **Artificial Intelligence**. My work focuses on the intersection of science, storytelling, and computation, and I find myself particularly drawn to patterns in nature.
+<p align="center">
+  I study data science at UC San Diego. I enjoy visualizing data, and I also like to write and take photos.
+</p>
 
----
+<p align="center">
+  <a href="https://dylandsouza.com">Personal Website</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/dsouza-dylan/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:dydsouza@ucsd.edu">Email</a>
+</p>
 
-## Technical Skills
-- **Languages:** SQL (PostgreSQL), Python, R, JavaScript, HTML, CSS, Java
-- **Libraries:** pandas, NumPy, statsmodels, SciPy, Matplotlib, Seaborn, scikit-learn, XGBoost, NLTK, HF Transformers, FAISS
-- **Frameworks:** dbt, Airflow, Spark, Streamlit, pytest, MLflow, PyTorch, LangChain, FastAPI
-- **Tools:** Git, GitHub Actions, AWS, BigQuery, Tableau, Power BI, Docker, Excel, Kafka, Iceberg, Neo4j, Bash, Claude Code
-- **Core Competencies:** EDA, Statistical Modeling, Hypothesis Testing, Data Visualization, Machine Learning, Feature Engineering, Time Series, NLP, Deep Learning, GenAI, RAG, Vector Databases, Prompt Engineering, CI/CD, Data Journalism
+<br>
 
----
+<p align="center">
+  <a href="https://dylandsouza.com/data-projects.html"><img src="images/projects.webp" alt="Data Projects: I enjoy visualizing data" width="32%"></a>
+  <a href="https://dylandsouza.com/blog.html"><img src="images/blog.webp" alt="Blog: I write occasionally" width="32%"></a>
+  <a href="https://dylandsouza.com/photography.html"><img src="images/photography.webp" alt="Photography: proof I touch grass" width="32%"></a>
+</p>
 
-##  Get in Touch
-- Email: [dydsouza@ucsd.edu]
-- GitHub: [@dsouza-dylan](https://github.com/dsouza-dylan)
-- LinkedIn: [@dsouza-dylan](https://www.linkedin.com/in/dsouza-dylan/)
